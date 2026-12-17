@@ -1503,4 +1503,4 @@ def main():
     bot.run(TOKEN, log_handler=None, reconnect=True)
 
 if __name__ == "__main__":
-main()
+    main()
