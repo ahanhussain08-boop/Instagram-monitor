@@ -35,7 +35,7 @@ except ImportError:
 # Configuration is read from the same directory as this file.
 ROOT = Path(__file__).resolve().parent
 load_dotenv(ROOT / ".env")
-TOKEN = "MTU4MjA2ODE1OTU0NzE4MzIxOA.GXEoet.yj1T0jzWBtO2vK_Tde-Wwz0rJADGtpYhHcXDeU"
+TOKEN = "os.getenv("DISCORD_TOKEN")
 OWNER_ID = int(os.getenv("OWNER_ID", "692345858292842526") or 0)
 ADMIN_IDS = {
     int(item.strip()) for item in os.getenv("ADMIN_IDS", "").split(",")
