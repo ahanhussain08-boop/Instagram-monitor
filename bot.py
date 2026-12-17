@@ -1495,11 +1495,12 @@ async def setchannel(interaction: discord.Interaction, kind: app_commands.Choice
 def main():
     if not TOKEN:
         raise SystemExit(
-            "DISCORD_TOKEN is missing. Create a .env file beside this script with "
-            "DISCORD_TOKEN=your_bot_token and OWNER_ID=your_discord_user_id."
+            "DISCORD_TOKEN is missing - set it in the "
+            "Environment tab on Render."
         )
+
+    print("DEBUG TOKEN_LEN:", len(TOKEN) if TOKEN else 0)
     bot.run(TOKEN, log_handler=None, reconnect=True)
 
-
 if __name__ == "__main__":
-    main()
+main()
